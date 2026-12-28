@@ -190,7 +190,7 @@ struct Panel: View {
         VStack(alignment: .leading, spacing: 6) {
             Text("Polling rate (Hz)").font(.subheadline.bold())
             Picker("Polling rate", selection: live(d.pollCode) { packet([0x08, $0]) }) {
-                ForEach(pollingRates, id: \.code) { Text("\($0.hz)").tag($0.code) }
+                ForEach(pollingRates, id: \.code) { Text(verbatim: "\($0.hz)").tag($0.code) } // no "1,000"
             }
             .pickerStyle(.segmented)
             .labelsHidden()
