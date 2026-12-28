@@ -5,6 +5,8 @@ macOS menu bar app for the URX Core M1 mouse, over the 2.4 GHz dongle, USB cable
 Shows battery and connection; sets polling rate, DPI slots, sleep timers, click debounce, scroll release,
 angle snapping, ripple correction and low latency mode. Low-battery notifications and launch at login.
 
+![The menu bar panel, connected over Bluetooth](docs/panel.png)
+
 Protocol notes (Rongyuan, decoded from the URX web hub): [PROTOCOL.md](PROTOCOL.md).
 
 ## Build
