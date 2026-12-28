@@ -1,0 +1,5 @@
+.DS_Store
+build/
+CoreM1.app/
+xcuserdata/
+.claude/
